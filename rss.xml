@@ -4,7 +4,7 @@
   <link>https://thepickyreader.com/</link>
   <description>New and notable theology releases, tracked weekly.</description>
   <language>en-us</language>
-  <lastBuildDate>Sat, 19 Dec 2026 02:29:24 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 02:51:27 +0000</lastBuildDate>
     <item>
       <title>The Works of Samuel Rutherford, Volume 9 — Lex, Rex — Samuel Rutherford; ed. Karie Schultz · gen. ed. Chad Van Dixhoorn</title>
       <link>https://thepickyreader.com/book-the-works-of-samuel-rutherford-volume-9-lex-rex</link>
@@ -27,25 +27,11 @@
       <description>Within the chapters of this book, Coleman M. Ford offers insight into the Baptist thought and practice that shaped the communal life within the local church.</description>
     </item>
     <item>
-      <title>Hello, Baby! Bible Storybook — Antonia Woodward</title>
-      <link>https://thepickyreader.com/book-hello-baby-bible-storybook</link>
-      <guid>https://thepickyreader.com/book-hello-baby-bible-storybook</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>A board book with a carry handle presenting sixteen Bible stories, from Creation and Noah&#x27;s ark to Jesus&#x27; miracles and resurrection, with animal sounds and opposites.</description>
-    </item>
-    <item>
       <title>America and the Blitz — Sean Dettman</title>
       <link>https://thepickyreader.com/book-america-and-the-blitz</link>
       <guid>https://thepickyreader.com/book-america-and-the-blitz</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <description>Sean Dettman examines how American public opinion and U.S. policy toward Great Britain took shape during the Blitz of 1940 and 1941.</description>
-    </item>
-    <item>
-      <title>Worship and Liturgy — Paul J. Grime</title>
-      <link>https://thepickyreader.com/book-worship-and-liturgy</link>
-      <guid>https://thepickyreader.com/book-worship-and-liturgy</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>A guide to the Sunday service, from preaching and prayer to the lectionary and sacraments, arguing that historic liturgy keeps a congregation receiving from Christ. Grime, of Concordia Theological Seminary, writes as a confessional Lutheran; Baptist and Reformed readers will part ways on the sacraments but still profit from his case for ordered worship.</description>
     </item>
     <item>
       <title>An Introduction to Biblical Ethics — Robertson McQuilkin, Paul Copan</title>
@@ -55,11 +41,11 @@
       <description>McQuilkin and Copan&#x27;s ethics textbook, organized around the Ten Commandments and covering love, law, sin, and virtue before turning to marriage, life issues, work, truth, and church and state. The fourth edition adds material on immigration, just war, gender identity, artificial intelligence, and transhumanism.</description>
     </item>
     <item>
-      <title>The Rothschilds — Harry Freedman</title>
-      <link>https://thepickyreader.com/book-the-rothschilds</link>
-      <guid>https://thepickyreader.com/book-the-rothschilds</guid>
+      <title>Hello, Baby! Bible Storybook — Antonia Woodward</title>
+      <link>https://thepickyreader.com/book-hello-baby-bible-storybook</link>
+      <guid>https://thepickyreader.com/book-hello-baby-bible-storybook</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Harry Freedman follows individual members of the Rothschild family rather than the bank, from the Frankfurt ghetto through 250 years of finance, politics, philanthropy, and the antisemitism aimed at them.</description>
+      <description>A board book with a carry handle presenting sixteen Bible stories, from Creation and Noah&#x27;s ark to Jesus&#x27; miracles and resurrection, with animal sounds and opposites.</description>
     </item>
     <item>
       <title>The House of Cromwell — Miranda Malins</title>
@@ -67,6 +53,27 @@
       <guid>https://thepickyreader.com/book-the-house-of-cromwell</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <description>Miranda Malins follows the Cromwell family across two centuries, from Thomas Cromwell, Henry VIII&#x27;s minister during the English Reformation, to Oliver Cromwell and the relatives around them.</description>
+    </item>
+    <item>
+      <title>The Rothschilds — Harry Freedman</title>
+      <link>https://thepickyreader.com/book-the-rothschilds</link>
+      <guid>https://thepickyreader.com/book-the-rothschilds</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Harry Freedman follows individual members of the Rothschild family rather than the bank, from the Frankfurt ghetto through 250 years of finance, politics, philanthropy, and the antisemitism aimed at them.</description>
+    </item>
+    <item>
+      <title>Worship and Liturgy — Paul J. Grime</title>
+      <link>https://thepickyreader.com/book-worship-and-liturgy</link>
+      <guid>https://thepickyreader.com/book-worship-and-liturgy</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>A guide to the Sunday service, from preaching and prayer to the lectionary and sacraments, arguing that historic liturgy keeps a congregation receiving from Christ. Grime, of Concordia Theological Seminary, writes as a confessional Lutheran; Baptist and Reformed readers will part ways on the sacraments but still profit from his case for ordered worship.</description>
+    </item>
+    <item>
+      <title>Gettysburg Cavalry Commander — Edward G. Longacre</title>
+      <link>https://thepickyreader.com/book-gettysburg-cavalry-commander</link>
+      <guid>https://thepickyreader.com/book-gettysburg-cavalry-commander</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Edward G. Longacre writes the first full biography of Alfred Pleasonton, the self-promoting Union general who commanded the Army of the Potomac&#x27;s Cavalry Corps at Gettysburg.</description>
     </item>
     <item>
       <title>Minor Prophets I — Beth M. Stovell · Story of God Bible Commentary</title>
@@ -90,11 +97,11 @@
       <description>Henry R. Schlesinger traces how wealthy American amateurs, from Vincent Astor and New York Yacht Club members to Virginia Hall, served U.S. intelligence over two centuries. He co-authored Spycraft.</description>
     </item>
     <item>
-      <title>Gettysburg Cavalry Commander — Edward G. Longacre</title>
-      <link>https://thepickyreader.com/book-gettysburg-cavalry-commander</link>
-      <guid>https://thepickyreader.com/book-gettysburg-cavalry-commander</guid>
+      <title>The Hour Strikes — Evan Thomas &amp; Oscie Thomas</title>
+      <link>https://thepickyreader.com/book-the-hour-strikes</link>
+      <guid>https://thepickyreader.com/book-the-hour-strikes</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Edward G. Longacre writes the first full biography of Alfred Pleasonton, the self-promoting Union general who commanded the Army of the Potomac&#x27;s Cavalry Corps at Gettysburg.</description>
+      <description>Six months in three war rooms. The Thomases argue the war was decided before Pearl Harbor — by a partnership forming and a dictator compounding his errors.</description>
     </item>
     <item>
       <title>The Vigilance Network — Carrie Hagen</title>
@@ -102,13 +109,6 @@
       <guid>https://thepickyreader.com/book-the-vigilance-network</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <description>Carrie Hagen tells the story of Philadelphia&#x27;s Black and white abolitionists, among them William Still, Robert Purvis, and Lucretia Mott, who helped people escaping slavery before the Civil War.</description>
-    </item>
-    <item>
-      <title>The Hour Strikes — Evan Thomas &amp; Oscie Thomas</title>
-      <link>https://thepickyreader.com/book-the-hour-strikes</link>
-      <guid>https://thepickyreader.com/book-the-hour-strikes</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Six months in three war rooms. The Thomases argue the war was decided before Pearl Harbor — by a partnership forming and a dictator compounding his errors.</description>
     </item>
     <item>
       <title>Psalms as Poetry — Ethan C. Jones</title>
@@ -125,32 +125,11 @@
       <description>Elizabeth Rodini traces two thousand years on one block of Via delle Botteghe Oscure in Rome, from an ancient theater complex to the convent, museum, shops, and residents that followed.</description>
     </item>
     <item>
-      <title>The Silent Bells — N. D. Wilson</title>
-      <link>https://thepickyreader.com/book-the-silent-bells</link>
-      <guid>https://thepickyreader.com/book-the-silent-bells</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <description>The last book in the Ashtown Burials series. Ashtown has fallen, and Cyrus and Antigone are separated as an old evil is about to be set loose. Readers should start with The Dragon&#x27;s Tooth.</description>
-    </item>
-    <item>
-      <title>Four Questions God Asks — Carolyn Weber</title>
-      <link>https://thepickyreader.com/book-four-questions-god-asks</link>
-      <guid>https://thepickyreader.com/book-four-questions-god-asks</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Where are you? What do you want? Who do you say I am? Do you love me? Carolyn Weber takes these four questions from Scripture and helps readers think through how they would answer.</description>
-    </item>
-    <item>
       <title>A Meeting on Mincing Lane — Michael Bundock</title>
       <link>https://thepickyreader.com/book-a-meeting-on-mincing-lane</link>
       <guid>https://thepickyreader.com/book-a-meeting-on-mincing-lane</guid>
       <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
       <description>Michael Bundock follows Granville Sharp, a London civil servant who taught himself law to fight slavery, through the Somerset case, the Zong massacre, and the founding of Sierra Leone.</description>
-    </item>
-    <item>
-      <title>Old Testament Use of Old Testament in Parallel Layout Set — Gary Edward Schnittjer</title>
-      <link>https://thepickyreader.com/book-old-testament-use-of-old-testament-in-parallel-layout-set</link>
-      <guid>https://thepickyreader.com/book-old-testament-use-of-old-testament-in-parallel-layout-set</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Schnittjer sets the Hebrew and NIV side by side and color-codes where later Old Testament writers borrow and develop earlier texts, Torah and Prophets in one volume, Writings in the other. A reference set for preachers who want to watch Scripture interpret itself, built as a companion to his 2021 guide.</description>
     </item>
     <item>
       <title>Collapse — Jonathan Fennell</title>
@@ -160,18 +139,25 @@
       <description>The first of three planned volumes on the Second World War, beginning with Japan&#x27;s invasion of Manchuria in 1931 and running to 1941, drawn from archives in fourteen languages.</description>
     </item>
     <item>
-      <title>Nahum, Habakkuk, Zephaniah &amp; Haggai — Christopher D. E. Moll, Rohintan Mody, Thomas Petter, Taylor Turkington</title>
-      <link>https://thepickyreader.com/book-nahum-habakkuk-zephaniah-and-haggai</link>
-      <guid>https://thepickyreader.com/book-nahum-habakkuk-zephaniah-and-haggai</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Four contributors take Nahum, Habakkuk, Zephaniah, and Haggai in turn, setting out each book&#x27;s history, structure, and theology beside the NIV text, with judgment and mercy held together. A preacher-facing volume in Hodder&#x27;s 50-volume series, useful for anyone teaching prophets most congregations skip.</description>
+      <title>Four Questions God Asks — Carolyn Weber</title>
+      <link>https://thepickyreader.com/book-four-questions-god-asks</link>
+      <guid>https://thepickyreader.com/book-four-questions-god-asks</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Where are you? What do you want? Who do you say I am? Do you love me? Carolyn Weber takes these four questions from Scripture and helps readers think through how they would answer.</description>
     </item>
     <item>
-      <title>Joel &amp; Amos — Panagiotis Kantartzis, Georgios Adam</title>
-      <link>https://thepickyreader.com/book-joel-and-amos</link>
-      <guid>https://thepickyreader.com/book-joel-and-amos</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <description>A Hodder Bible Commentary volume on two short prophets, their demand for justice, honest worship and repentance, and the day-of-the-Lord language the New Testament picked up. Laid out in sermon- and study-sized sections, it is a working tool for preachers and small group leaders rather than a technical reference.</description>
+      <title>Old Testament Use of Old Testament in Parallel Layout Set — Gary Edward Schnittjer</title>
+      <link>https://thepickyreader.com/book-old-testament-use-of-old-testament-in-parallel-layout-set</link>
+      <guid>https://thepickyreader.com/book-old-testament-use-of-old-testament-in-parallel-layout-set</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Schnittjer sets the Hebrew and NIV side by side and color-codes where later Old Testament writers borrow and develop earlier texts, Torah and Prophets in one volume, Writings in the other. A reference set for preachers who want to watch Scripture interpret itself, built as a companion to his 2021 guide.</description>
+    </item>
+    <item>
+      <title>The Silent Bells — N. D. Wilson</title>
+      <link>https://thepickyreader.com/book-the-silent-bells</link>
+      <guid>https://thepickyreader.com/book-the-silent-bells</guid>
+      <pubDate>Tue, 24 Nov 2026 00:00:00 +0000</pubDate>
+      <description>The last book in the Ashtown Burials series. Ashtown has fallen, and Cyrus and Antigone are separated as an old evil is about to be set loose. Readers should start with The Dragon&#x27;s Tooth.</description>
     </item>
     <item>
       <title>Colossians &amp; Philemon — Rebecca McLaughlin</title>
@@ -181,11 +167,39 @@
       <description>McLaughlin works through Colossians and Philemon with Christ&#x27;s supremacy at the center, reading Paul&#x27;s household instructions and his plea for Onesimus in their first-century setting. Her first commentary, and an early volume in a new 50-volume NIV series built in talk-sized sections for preachers and small group leaders.</description>
     </item>
     <item>
+      <title>Joel &amp; Amos — Panagiotis Kantartzis, Georgios Adam</title>
+      <link>https://thepickyreader.com/book-joel-and-amos</link>
+      <guid>https://thepickyreader.com/book-joel-and-amos</guid>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      <description>A Hodder Bible Commentary volume on two short prophets, their demand for justice, honest worship and repentance, and the day-of-the-Lord language the New Testament picked up. Laid out in sermon- and study-sized sections, it is a working tool for preachers and small group leaders rather than a technical reference.</description>
+    </item>
+    <item>
+      <title>Nahum, Habakkuk, Zephaniah &amp; Haggai — Christopher D. E. Moll, Rohintan Mody, Thomas Petter, Taylor Turkington</title>
+      <link>https://thepickyreader.com/book-nahum-habakkuk-zephaniah-and-haggai</link>
+      <guid>https://thepickyreader.com/book-nahum-habakkuk-zephaniah-and-haggai</guid>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Four contributors take Nahum, Habakkuk, Zephaniah, and Haggai in turn, setting out each book&#x27;s history, structure, and theology beside the NIV text, with judgment and mercy held together. A preacher-facing volume in Hodder&#x27;s 50-volume series, useful for anyone teaching prophets most congregations skip.</description>
+    </item>
+    <item>
       <title>2 Peter &amp; Jude — Richard D. Phillips (ed.)</title>
       <link>https://thepickyreader.com/book-2-peter-and-jude</link>
       <guid>https://thepickyreader.com/book-2-peter-and-jude</guid>
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
       <description>Two urgent epistles on false teaching, expounded in the Reformed Expository Commentary series.</description>
+    </item>
+    <item>
+      <title>40 Questions About Apologetics — Timothy S. Yoder</title>
+      <link>https://thepickyreader.com/book-40-questions-about-apologetics</link>
+      <guid>https://thepickyreader.com/book-40-questions-about-apologetics</guid>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+      <description>A new volume in Kregel&#x27;s 40 Questions series, walking through the whole field of apologetics in short, answerable chapters. A lay-accessible introduction that does not dumb the questions down.</description>
+    </item>
+    <item>
+      <title>40 Questions About the Apocrypha and Pseudepigrapha — Phillip J. Long</title>
+      <link>https://thepickyreader.com/book-40-questions-about-the-apocrypha-and-pseudepigrapha</link>
+      <guid>https://thepickyreader.com/book-40-questions-about-the-apocrypha-and-pseudepigrapha</guid>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Phillip Long answers forty questions about the Apocrypha and Pseudepigrapha, with a foreword from David deSilva. Second Temple background for Christian readers who want to know what these books are and why they matter for reading the New Testament.</description>
     </item>
     <item>
       <title>A Christian&#x27;s Pocket Guide to Biblical Interpretation — Gerald Bray</title>
@@ -195,24 +209,10 @@
       <description>Gerald Bray&#x27;s short history of how Christians have read the Bible, from the early church through the medieval period, the Reformation and modern scholarship. A good first book on the subject for someone who won&#x27;t pick up a full-length history.</description>
     </item>
     <item>
-      <title>The Suffering Servant — J. Gordon McConville · Touchstone Texts</title>
-      <link>https://thepickyreader.com/book-the-suffering-servant</link>
-      <guid>https://thepickyreader.com/book-the-suffering-servant</guid>
+      <title>A Commentary on Daniel — Gregory Goswell</title>
+      <link>https://thepickyreader.com/book-a-commentary-on-daniel</link>
+      <guid>https://thepickyreader.com/book-a-commentary-on-daniel</guid>
       <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Gordon McConville gives Isaiah 53 a full exposition: true to its Old Testament setting, alert to how the church has read it, and plainly Christian in its conclusions. A short book on one great text, which is exactly what this series is for, and a welcome companion for anyone preaching the Servant Songs.</description>
-    </item>
-    <item>
-      <title>From Airmen to Aslan with C. S. Lewis — Bruce R. Johnson</title>
-      <link>https://thepickyreader.com/book-from-airmen-to-aslan-with-c-s-lewis</link>
-      <guid>https://thepickyreader.com/book-from-airmen-to-aslan-with-c-s-lewis</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Bruce R. Johnson examines C. S. Lewis&#x27;s wartime talks to RAF airmen and how that ministry shaped his apologetics and later writing. Johnson edits Sehnsucht: The C. S. Lewis Journal.</description>
-    </item>
-    <item>
-      <title>Admiral Yamamoto — Ronald Drabkin</title>
-      <link>https://thepickyreader.com/book-admiral-yamamoto</link>
-      <guid>https://thepickyreader.com/book-admiral-yamamoto</guid>
-      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Ronald Drabkin uses newly found Japanese sources to reassess Isoroku Yamamoto, the admiral who planned Pearl Harbor, including his time at Harvard and his resentment of American racial policies.</description>
+      <description>A complete exegetical commentary on Daniel in the Kregel Exegetical Library from Gregory Goswell, a careful OT scholar with a rare sense for how books fit together. Handles the visions with sobriety and keeps the exile-and-kingdom theology front and center.</description>
     </item>
 </channel></rss>

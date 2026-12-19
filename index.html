@@ -214,6 +214,33 @@ a{color:inherit}
 /* header: cream, big P mark */
 .brandmark{height:88px;width:auto;display:block}
 .brand{display:flex;flex-direction:row;align-items:center;gap:12px}
+/* Christmas strip + booth card (Dec 2026) */
+.xmas{margin:34px 0 0;display:grid;grid-template-columns:auto 1fr 1fr;gap:0;background:#7a2534;color:#f8f1e6;border-radius:12px;overflow:hidden}
+.xmas[hidden]{display:none}
+.xmas h2{font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:23px;line-height:1.2;margin:0;padding:22px 26px;display:flex;align-items:center;max-width:285px}
+.xmas a{display:flex;flex-direction:column;justify-content:center;text-decoration:none;color:inherit;padding:20px 24px;border-left:1px solid rgba(248,241,230,.22);font-size:15px;line-height:1.5}
+.xmas a:hover{background:rgba(248,241,230,.07)}
+.xmas a b{display:block;font-family:'Open Sans',sans-serif;font-size:14px;letter-spacing:.3px;margin-bottom:3px}
+.booth{margin:24px 0 0;display:grid;grid-template-columns:1.15fr 1fr;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.booth .bphoto{display:block;min-height:330px;background:#2c362b}
+.booth .bphoto img{width:100%;height:100%;object-fit:cover;display:block}
+.booth .bbody{padding:30px 34px;align-self:center}
+.booth .bkick{font-family:'Open Sans',sans-serif;font-size:11.5px;letter-spacing:2.4px;text-transform:uppercase;color:var(--accent);font-weight:700;margin:0 0 8px}
+.booth h2{font-family:'Fraunces',Georgia,serif;font-weight:600;font-size:31px;line-height:1.15;margin:0 0 10px}
+.booth p{margin:0 0 14px;font-size:16px}
+.booth .bwhere{font-family:'Open Sans',sans-serif;font-size:14px;line-height:1.65;color:var(--muted);margin:0 0 18px}
+.booth .bwhere b{color:var(--ink)}
+.booth .btn{margin:0 8px 8px 0}
+.booth .btn-line{border:1px solid var(--green);color:var(--green)}
+@media(max-width:760px){
+  .xmas{grid-template-columns:1fr;margin-top:24px}
+  .xmas h2{max-width:none;padding:18px 20px 12px;font-size:22px}
+  .xmas a{border-left:0;border-top:1px solid rgba(248,241,230,.22);padding:14px 20px}
+  .booth{grid-template-columns:1fr}
+  .booth .bphoto{min-height:0;aspect-ratio:4/3}
+  .booth .bbody{padding:22px 20px 18px}
+  .booth h2{font-size:26px}
+}
 </style>
 <link rel="alternate" type="application/rss+xml" title="The Picky Reader — New Releases" href="/rss.xml">
 </head>
@@ -253,6 +280,25 @@ a{color:inherit}
 </section>
 
 <main class="wrap">
+<!-- Christmas strip: hides itself after data-until. Safe to delete in January. -->
+<section class="xmas" id="xmas" data-until="2026-12-24" aria-label="Christmas gifts">
+  <h2>Still looking for a Christmas gift?</h2>
+  <a href="visit.html"><b>Find one at the booth &rarr;</b>Books about Christmas, and complete sets ready to wrap.</a>
+  <a href="list-gift-guide-2026.html"><b>See the gift guide &rarr;</b>Nine Christian books worth giving. Check delivery dates before you order.</a>
+</section>
+<script>(function(){var x=document.getElementById('xmas');if(x&&new Date()>new Date(x.getAttribute('data-until')+'T23:59:59'))x.hidden=true;})();</script>
+
+<section class="booth" aria-label="Visit the booth">
+  <a class="bphoto" href="visit.html"><img src="booth-a7-share.jpg" width="1200" height="630" alt="The Picky Reader booth at Mercantile at the Ridge, with bookshelves on both sides and a round display table in front"></a>
+  <div class="bbody">
+    <p class="bkick">In Chattanooga</p>
+    <h2>Come see the booth</h2>
+    <p>A room full of used and vintage books: theology, history, art, and more.</p>
+    <p class="bwhere"><b>Mercantile at the Ridge, end of Aisle 7</b><br>6725 Ringgold Rd, Chattanooga, TN 37412<br>Mon&ndash;Sat 10&ndash;6 &middot; Sun 11&ndash;6</p>
+    <a class="btn btn-green" href="visit.html">See the booth</a><a class="btn btn-line" href="https://www.google.com/maps/search/?api=1&amp;query=Mercantile+at+the+Ridge+6725+Ringgold+Rd+Chattanooga+TN+37412" target="_blank" rel="noopener">Get directions</a>
+  </div>
+</section>
+
 <section class="featured" aria-label="Featured release">
   <div class="feat">
     <a class="fcover" href="book-meet-the-dutch-puritans.html">
@@ -264,8 +310,8 @@ a{color:inherit}
       <p class="fby">Joel R. Beeke, Willem J. op &#x27;t Hof &amp; Jan van de Kamp, eds. &middot; Reformation Heritage Books &middot; Church History</p>
       <p class="fdesc">Fifty short lives from the Dutch Further Reformation, the Netherlands&#x27; counterpart to the English Puritans: pastors, theologians, statesmen and ordinary believers, most of them never before available in English. Translated by Bartel Elshout, it opens a tradition Reformed readers have heard about but rarely met.</p>
       <div class="fbuy">
-        <a class="fbtn fbtn-solid" href="https://www.amazon.com/dp/B0HS161N34?tag=pulpitandpage-20">Amazon &rarr;</a>
-        <a class="fbtn fbtn-ghost" href="https://bookshop.org/a/127643/9798886863048">Bookshop &rarr;</a>
+        <a class="fbtn fbtn-solid" href="https://www.amazon.com/dp/B0HS161N34?tag=pulpitandpage-20" rel="sponsored">Amazon &rarr;</a>
+        <a class="fbtn fbtn-ghost" href="https://bookshop.org/a/127643/9798886863048" rel="sponsored">Bookshop &rarr;</a>
         <a class="fmore" href="book-meet-the-dutch-puritans.html">More about this book &rarr;</a>
       </div>
     </div>
@@ -327,7 +373,7 @@ a{color:inherit}
 
   <section class="section" id="shelves">
     <div class="section-head"><h2>The Shelves</h2></div>
-    <p class="lead">Each shelf is its own weekly newsletter and its own corner of the store. Subscribe to the ones you love — start with the one that's open.</p>
+    <p class="lead">Each shelf is its own weekly newsletter and its own corner of the store. Subscribe to the ones you love.</p>
     <div class="grid">
       <div class="shelf-card">
         <span class="badge live">Now open</span>
@@ -358,8 +404,8 @@ a{color:inherit}
         <article class="card"><a href="book-the-works-of-samuel-rutherford-volume-9-lex-rex.html"><div class="cover"><img src="rutherford-works-volume-9.webp" alt="The Works of Samuel Rutherford, Volume 9 — Lex, Rex"></div><div class="body"><p class="by">Reformation Heritage Books · Historical Theology</p><h3>The Works of Samuel Rutherford, Volume 9 — Lex, Rex</h3><p class="desc">Rutherford's 1644 case for limited monarchy and the rule of law, burned by royal authorities after the Restoration.</p></div></a></article>
         <article class="card"><a href="book-selling-the-word-of-god.html"><div class="cover"><img src="selling-the-word-of-god.webp" alt="Selling the Word of God"></div><div class="body"><p class="by">Bodleian Library Publishing · Church History</p><h3>Selling the Word of God</h3><p class="desc">From Tyndale's 1525 New Testament to the King James Bible, the English Bible's early years told as a publishing story, for…</p></div></a></article>
         <article class="card"><a href="book-a-communion-of-saints.html"><div class="cover"><img src="a-communion-of-saints.webp" alt="A Communion of Saints"></div><div class="body"><p class="by">B&amp;H Academic · Historical Theology</p><h3>A Communion of Saints</h3><p class="desc">Within the chapters of this book, Coleman M. Ford offers insight into the Baptist thought and practice that shaped the communal…</p></div></a></article>
-        <article class="card"><a href="book-worship-and-liturgy.html"><div class="cover"><img src="worship-and-liturgy.webp" alt="Worship and Liturgy"></div><div class="body"><p class="by">Baker Books · Worship</p><h3>Worship and Liturgy</h3><p class="desc">A guide to the Sunday service, from preaching and prayer to the lectionary and sacraments, arguing that historic liturgy keeps a…</p></div></a></article>
         <article class="card"><a href="book-an-introduction-to-biblical-ethics.html"><div class="cover"><img src="an-introduction-to-biblical-ethics.webp" alt="An Introduction to Biblical Ethics"></div><div class="body"><p class="by">IVP Academic · Christian Ethics</p><h3>An Introduction to Biblical Ethics</h3><p class="desc">McQuilkin and Copan's ethics textbook, organized around the Ten Commandments and covering love, law, sin, and virtue before…</p></div></a></article>
+        <article class="card"><a href="book-worship-and-liturgy.html"><div class="cover"><img src="worship-and-liturgy.webp" alt="Worship and Liturgy"></div><div class="body"><p class="by">Baker Books · Worship</p><h3>Worship and Liturgy</h3><p class="desc">A guide to the Sunday service, from preaching and prayer to the lectionary and sacraments, arguing that historic liturgy keeps a…</p></div></a></article>
       </noscript>
     </div>
     </div>
@@ -372,11 +418,11 @@ a{color:inherit}
       <p class="shelfrow-sub">The newest history worth a slow, attentive read.</p>
       <div class="grid5" id="shelf-grid-history">
       <noscript>
-        <article class="card"><a href="book-america-and-the-blitz.html"><div class="cover"><img src="https://m.media-amazon.com/images/P/0826223648.01._SCLZZZZZZZ_.jpg" alt="America and the Blitz"></div><div class="body"><p class="by">University of Missouri Press · Military History</p><h3>America and the Blitz</h3><p class="desc">Sean Dettman examines how American public opinion and U.S.</p></div></a></article>
+        <article class="card"><a href="book-america-and-the-blitz.html"><div class="cover"><img src="https://m.media-amazon.com/images/P/0826223648.01._SCLZZZZZZZ_.jpg" alt="America and the Blitz"></div><div class="body"><p class="by">University of Missouri Press · Military History</p><h3>America and the Blitz</h3><p class="desc">Sean Dettman examines how American public opinion and U.S. policy toward Great Britain took shape during the Blitz of 1940 and…</p></div></a></article>
         <article class="card"><a href="book-the-rothschilds.html"><div class="cover"><img src="https://images-us.bookshop.org/ingram/9781335000972.jpg?width=600" alt="The Rothschilds"></div><div class="body"><p class="by">Hanover Square Press · World History</p><h3>The Rothschilds</h3><p class="desc">Harry Freedman follows individual members of the Rothschild family rather than the bank, from the Frankfurt ghetto through 250…</p></div></a></article>
-        <article class="card"><a href="book-the-age-of-amateurs.html"><div class="cover"><img src="https://images-us.bookshop.org/ingram/9798897102266.jpg?width=600" alt="The Age of Amateurs"></div><div class="body"><p class="by">Pegasus Books · Military History</p><h3>The Age of Amateurs</h3><p class="desc">Henry R. Schlesinger traces how wealthy American amateurs, from Vincent Astor and New York Yacht Club members to Virginia Hall,…</p></div></a></article>
         <article class="card"><a href="book-gettysburg-cavalry-commander.html"><div class="cover"><img src="https://images-us.bookshop.org/ingram/9781640127104.jpg?width=600" alt="Gettysburg Cavalry Commander"></div><div class="body"><p class="by">Potomac Books · Military History</p><h3>Gettysburg Cavalry Commander</h3><p class="desc">Edward G. Longacre writes the first full biography of Alfred Pleasonton, the self-promoting Union general who commanded the Army…</p></div></a></article>
-        <article class="card"><a href="book-the-vigilance-network.html"><div class="cover"><img src="https://images-us.bookshop.org/ingram/9780820377421.jpg?width=600" alt="The Vigilance Network"></div><div class="body"><p class="by">University of Georgia Press · American History</p><h3>The Vigilance Network</h3><p class="desc">Carrie Hagen tells the story of Philadelphia's Black and white abolitionists, among them William Still, Robert Purvis, and…</p></div></a></article>
+        <article class="card"><a href="book-the-age-of-amateurs.html"><div class="cover"><img src="https://images-us.bookshop.org/ingram/9798897102266.jpg?width=600" alt="The Age of Amateurs"></div><div class="body"><p class="by">Pegasus Books · Military History</p><h3>The Age of Amateurs</h3><p class="desc">Henry R. Schlesinger traces how wealthy American amateurs, from Vincent Astor and New York Yacht Club members to Virginia Hall,…</p></div></a></article>
+        <article class="card"><a href="book-the-hour-strikes.html"><div class="cover"><img src="https://images-us.bookshop.org/ingram/9780593597156.jpg?width=600" alt="The Hour Strikes"></div><div class="body"><p class="by">Random House · Military History</p><h3>The Hour Strikes</h3><p class="desc">Six months in three war rooms. The Thomases argue the war was decided before Pearl Harbor — by a partnership forming and a…</p></div></a></article>
       </noscript>
     </div>
     </div>
@@ -388,26 +434,26 @@ a{color:inherit}
      {t:"The Works of Samuel Rutherford, Volume 9 — Lex, Rex",by:"Reformation Heritage Books · Historical Theology",img:"rutherford-works-volume-9.webp",u:"book-the-works-of-samuel-rutherford-volume-9-lex-rex.html",dt:"2026-12-18",sh:"theology",d:"Rutherford's 1644 case for limited monarchy and the rule of law, burned by royal authorities after the Restoration."},
      {t:"Selling the Word of God",by:"Bodleian Library Publishing · Church History",img:"selling-the-word-of-god.webp",u:"book-selling-the-word-of-god.html",dt:"2026-12-17",sh:"theology",d:"From Tyndale's 1525 New Testament to the King James Bible, the English Bible's early years told as a publishing story, for…"},
      {t:"A Communion of Saints",by:"B&amp;H Academic · Historical Theology",img:"a-communion-of-saints.webp",u:"book-a-communion-of-saints.html",dt:"2026-12-15",sh:"theology",d:"Within the chapters of this book, Coleman M. Ford offers insight into the Baptist thought and practice that shaped the communal…"},
-     {t:"Worship and Liturgy",by:"Baker Books · Worship",img:"worship-and-liturgy.webp",u:"book-worship-and-liturgy.html",dt:"2026-12-08",sh:"theology",d:"A guide to the Sunday service, from preaching and prayer to the lectionary and sacraments, arguing that historic liturgy keeps a…"},
      {t:"An Introduction to Biblical Ethics",by:"IVP Academic · Christian Ethics",img:"an-introduction-to-biblical-ethics.webp",u:"book-an-introduction-to-biblical-ethics.html",dt:"2026-12-08",sh:"theology",d:"McQuilkin and Copan's ethics textbook, organized around the Ten Commandments and covering love, law, sin, and virtue before…"},
+     {t:"Worship and Liturgy",by:"Baker Books · Worship",img:"worship-and-liturgy.webp",u:"book-worship-and-liturgy.html",dt:"2026-12-08",sh:"theology",d:"A guide to the Sunday service, from preaching and prayer to the lectionary and sacraments, arguing that historic liturgy keeps a…"},
      {t:"Minor Prophets I",by:"Zondervan Academic · Commentary",img:"minor-prophets-i.webp",u:"book-minor-prophets-i.html",dt:"2026-12-01",sh:"theology",d:"Beth Stovell on the first half of the Minor Prophets in the Story of God Bible Commentary, reading each book within the Bible's…"},
      {t:"Psalms as Poetry",by:"Baylor University Press · Biblical Studies",img:"psalms-as-poetry.webp",u:"book-psalms-as-poetry.html",dt:"2026-11-30",sh:"theology",d:"Jones reads the Psalter as poetry to be heard rather than decoded, with chapters on imagination, sound, metaphor, line and form,…"},
-     {t:"Four Questions God Asks",by:"Baker Books · Christian Living",img:"https://images-us.bookshop.org/ingram/9781540905406.jpg?width=600",u:"book-four-questions-god-asks.html",dt:"2026-11-24",sh:"theology",d:"Where are you?"},
+     {t:"Four Questions God Asks",by:"Baker Books · Christian Living",img:"https://images-us.bookshop.org/ingram/9781540905406.jpg?width=600",u:"book-four-questions-god-asks.html",dt:"2026-11-24",sh:"theology",d:"Where are you? What do you want? Who do you say I am?"},
      {t:"Old Testament Use of Old Testament in Parallel Layout Set",by:"Zondervan Academic · Biblical Studies",img:"old-testament-use-of-old-testament-in-parallel-layout-set.webp",u:"book-old-testament-use-of-old-testament-in-parallel-layout-set.html",dt:"2026-11-24",sh:"theology",d:"Schnittjer sets the Hebrew and NIV side by side and color-codes where later Old Testament writers borrow and develop earlier…"},
-     {t:"Nahum, Habakkuk, Zephaniah & Haggai",by:"Hodder Faith · Commentary",img:"nahum-habakkuk-zephaniah-haggai.webp",u:"book-nahum-habakkuk-zephaniah-and-haggai.html",dt:"2026-11-19",sh:"theology",d:"Four contributors take Nahum, Habakkuk, Zephaniah, and Haggai in turn, setting out each book's history, structure, and theology…"},
-     {t:"Joel & Amos",by:"Hodder Faith · Commentary",img:"joel-amos.webp",u:"book-joel-and-amos.html",dt:"2026-11-19",sh:"theology",d:"A Hodder Bible Commentary volume on two short prophets, their demand for justice, honest worship and repentance, and the…"},
      {t:"Colossians & Philemon",by:"Hodder Faith · Commentary",img:"colossians-philemon.webp",u:"book-colossians-and-philemon-hodder.html",dt:"2026-11-19",sh:"theology",d:"McLaughlin works through Colossians and Philemon with Christ's supremacy at the center, reading Paul's household instructions…"},
-     {t:"America and the Blitz",by:"University of Missouri Press · Military History",img:"https://m.media-amazon.com/images/P/0826223648.01._SCLZZZZZZZ_.jpg",u:"book-america-and-the-blitz.html",dt:"2026-12-08",sh:"history",d:"Sean Dettman examines how American public opinion and U.S."},
+     {t:"Joel & Amos",by:"Hodder Faith · Commentary",img:"joel-amos.webp",u:"book-joel-and-amos.html",dt:"2026-11-19",sh:"theology",d:"A Hodder Bible Commentary volume on two short prophets, their demand for justice, honest worship and repentance, and the…"},
+     {t:"Nahum, Habakkuk, Zephaniah & Haggai",by:"Hodder Faith · Commentary",img:"nahum-habakkuk-zephaniah-haggai.webp",u:"book-nahum-habakkuk-zephaniah-and-haggai.html",dt:"2026-11-19",sh:"theology",d:"Four contributors take Nahum, Habakkuk, Zephaniah, and Haggai in turn, setting out each book's history, structure, and theology…"},
+     {t:"America and the Blitz",by:"University of Missouri Press · Military History",img:"https://m.media-amazon.com/images/P/0826223648.01._SCLZZZZZZZ_.jpg",u:"book-america-and-the-blitz.html",dt:"2026-12-08",sh:"history",d:"Sean Dettman examines how American public opinion and U.S. policy toward Great Britain took shape during the Blitz of 1940 and…"},
      {t:"The Rothschilds",by:"Hanover Square Press · World History",img:"https://images-us.bookshop.org/ingram/9781335000972.jpg?width=600",u:"book-the-rothschilds.html",dt:"2026-12-08",sh:"history",d:"Harry Freedman follows individual members of the Rothschild family rather than the bank, from the Frankfurt ghetto through 250…"},
-     {t:"The Age of Amateurs",by:"Pegasus Books · Military History",img:"https://images-us.bookshop.org/ingram/9798897102266.jpg?width=600",u:"book-the-age-of-amateurs.html",dt:"2026-12-01",sh:"history",d:"Henry R. Schlesinger traces how wealthy American amateurs, from Vincent Astor and New York Yacht Club members to Virginia Hall,…"},
      {t:"Gettysburg Cavalry Commander",by:"Potomac Books · Military History",img:"https://images-us.bookshop.org/ingram/9781640127104.jpg?width=600",u:"book-gettysburg-cavalry-commander.html",dt:"2026-12-01",sh:"history",d:"Edward G. Longacre writes the first full biography of Alfred Pleasonton, the self-promoting Union general who commanded the Army…"},
+     {t:"The Age of Amateurs",by:"Pegasus Books · Military History",img:"https://images-us.bookshop.org/ingram/9798897102266.jpg?width=600",u:"book-the-age-of-amateurs.html",dt:"2026-12-01",sh:"history",d:"Henry R. Schlesinger traces how wealthy American amateurs, from Vincent Astor and New York Yacht Club members to Virginia Hall,…"},
+     {t:"The Hour Strikes",by:"Random House · Military History",img:"https://images-us.bookshop.org/ingram/9780593597156.jpg?width=600",u:"book-the-hour-strikes.html",dt:"2026-12-01",sh:"history",d:"Six months in three war rooms. The Thomases argue the war was decided before Pearl Harbor — by a partnership forming and a…"},
      {t:"The Vigilance Network",by:"University of Georgia Press · American History",img:"https://images-us.bookshop.org/ingram/9780820377421.jpg?width=600",u:"book-the-vigilance-network.html",dt:"2026-12-01",sh:"history",d:"Carrie Hagen tells the story of Philadelphia's Black and white abolitionists, among them William Still, Robert Purvis, and…"},
-     {t:"The Hour Strikes",by:"Random House · Military History",img:"https://images-us.bookshop.org/ingram/9780593597156.jpg?width=600",u:"book-the-hour-strikes.html",dt:"2026-12-01",sh:"history",d:"Six months in three war rooms."},
      {t:"On the Street of the Hidden Shops",by:"University of Chicago Press · World History",img:"https://images-us.bookshop.org/ingram/9780226835068.jpg?width=600",u:"book-on-the-street-of-the-hidden-shops.html",dt:"2026-11-27",sh:"history",d:"Elizabeth Rodini traces two thousand years on one block of Via delle Botteghe Oscure in Rome, from an ancient theater complex to…"},
      {t:"A Meeting on Mincing Lane",by:"Yale University Press · World History",img:"https://m.media-amazon.com/images/P/0300264593.01._SCLZZZZZZZ_.jpg",u:"book-a-meeting-on-mincing-lane.html",dt:"2026-11-24",sh:"history",d:"Michael Bundock follows Granville Sharp, a London civil servant who taught himself law to fight slavery, through the Somerset…"},
      {t:"Collapse",by:"Simon &amp; Schuster · Military History",img:"https://images-us.bookshop.org/ingram/9781668075937.jpg?width=600",u:"book-collapse.html",dt:"2026-11-24",sh:"history",d:"The first of three planned volumes on the Second World War, beginning with Japan's invasion of Manchuria in 1931 and running to…"},
+     {t:"A Red Badge of Cotton",by:"Yale University Press · American History",img:"https://m.media-amazon.com/images/P/0300287143.01._SCLZZZZZZZ_.jpg",u:"book-a-red-badge-of-cotton.html",dt:"2026-11-17",sh:"history",d:"David Montejano follows Southern cotton from Texas and Louisiana plantations through the Mexican port of Matamoros to Northern…"},
      {t:"Admiral Yamamoto",by:"Tuttle Publishing · Military History",img:"https://images-us.bookshop.org/ingram/9784805320273.jpg?width=600",u:"book-admiral-yamamoto.html",dt:"2026-11-17",sh:"history",d:"Ronald Drabkin uses newly found Japanese sources to reassess Isoroku Yamamoto, the admiral who planned Pearl Harbor, including…"},
-     {t:"Joseph Hooker",by:"Stackpole Books · Military History",img:"https://images-us.bookshop.org/ingram/9780811778107.jpg?width=600",u:"book-joseph-hooker.html",dt:"2026-11-17",sh:"history",d:"Darin Wipperman's biography of Joseph Hooker, the first in more than eighty years, covers his rise through Antietam and…"},
      {t:"All Roads Lead to Rome",by:"Stackpole Books · Military History",img:"https://images-us.bookshop.org/ingram/9780811778077.jpg?width=600",u:"book-all-roads-lead-to-rome.html",dt:"2026-11-17",sh:"history",d:"Mark A. Olinger covers the 1944 Allied drive on Rome, from the front-line fighting to Mark Clark's disputes with the British,…"}
     ];
     function norm(s){return (s||"").replace(/&amp;/g,"&").replace(/\s+/g," ").trim().toLowerCase();}

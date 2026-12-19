@@ -745,6 +745,22 @@ var INDEX = [
   {t:"Understanding Natural Theology", s:"Christopher R. Brewer · Zondervan Academic · Theology", k:"Book", u:"book-understanding-natural-theology.html", x:"understanding natural theology christopher brewer mapping the terrain recent approaches"},
   {t:"With Me in the Valley", s:"David Gibson · Crossway · Biblical Studies", k:"Book", u:"book-with-me-in-the-valley.html", x:"with the valley david gibson biblical studies"},
   {t:"The Worship of the Reformed Church", s:"Terry L. Johnson · Mentor · Christian Focus · Worship", k:"Book", u:"book-worship-reformed-church.html", x:"the worship reformed church terry johnson"},
+  {t:"Visit the Booth", s:"Mercantile at the Ridge, end of Aisle 7, Chattanooga", k:"Page", u:"visit.html", x:"booth store shop hours directions address location mercantile ridge aisle antique mall east ridge"},
+  {t:"Used & Vintage Books", s:"Single copies, sold through our eBay store", k:"Page", u:"used.html", x:"used vintage ebay out of print secondhand"},
+  {t:"The Theology Shelf", s:"Shelf", k:"Page", u:"theology.html", x:"shelf theology"},
+  {t:"The History Shelf", s:"Shelf", k:"Page", u:"history.html", x:"shelf history"},
+  {t:"For Families", s:"Christian books for children, with age ranges", k:"Page", u:"theology.html#for-families", x:"kids children family picture books"},
+  {t:"Reading Lists", s:"All our curated lists", k:"Page", u:"lists.html", x:"lists reading recommendations"},
+  {t:"Newsletters", s:"The Theology Shelf and The History Shelf emails", k:"Page", u:"index.html#subscribe", x:"newsletter email subscribe sign up"},
+  {t:"About The Picky Reader", s:"Who we are and how to reach us", k:"Page", u:"pages.html#about", x:"about contact email"},
+  {t:"Christian Gift Guide 2026", s:"Nine Christian books worth giving", k:"List", u:"list-gift-guide-2026.html", x:"christmas gifts presents gift guide"},
+  {t:"Best New Books for Pastors", s:"Reading list", k:"List", u:"list-pastors.html", x:"pastor ministry preaching list"},
+  {t:"New Academic Theology to Watch", s:"Reading list", k:"List", u:"list-academic.html", x:"academic scholar seminary list"},
+  {t:"Essential Church History", s:"Reading list", k:"List", u:"list-church-history.html", x:"church history list"},
+  {t:"The Ancient & Medieval Church", s:"Reading list", k:"List", u:"list-ancient-medieval.html", x:"fathers augustine medieval list"},
+  {t:"The Reformation & the Reformers", s:"Reading list", k:"List", u:"list-reformation.html", x:"luther calvin reformation list"},
+  {t:"America's Christian Story", s:"Reading list", k:"List", u:"list-america.html", x:"american awakening civil war list"},
+  {t:"The Church & the World Wars", s:"Reading list", k:"List", u:"list-world-wars.html", x:"bonhoeffer wwii wwi war list"},
 ];
 var q=document.getElementById('q'), results=document.getElementById('results'), count=document.getElementById('count');
 function render(items, query){
@@ -756,16 +772,30 @@ function render(items, query){
   else { count.textContent = items.length+' result'+(items.length===1?'':'s')+' for “'+query+'”'; }
   if(items.length===0){ results.innerHTML='<p class="muted" style="padding:20px 0;">No matches — try a different term.</p>'; }
 }
+// Ignore case, accents, apostrophes and periods, and join initials, so
+// "C.S. Lewis", "C. S. Lewis" and "cs lewis" all match.
+function norm(x){
+  var d=document.createElement('textarea'); d.innerHTML=x;
+  return d.value.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')
+    .replace(/&/g,' and ').replace(/['\u2018\u2019]/g,'').replace(/\./g,' ').replace(/[^a-z0-9]+/g,' ').trim()
+    .replace(/\b([a-z]) (?=[a-z]\b)/g,'$1');
+}
+INDEX.forEach(function(i){ i.nt=' '+norm(i.t)+' '; i.n=' '+norm(i.t+' | '+i.s+' | '+i.x)+' '; });
 function search(){
-  var term=q.value.trim().toLowerCase();
+  var term=norm(q.value);
   if(!term){ render(INDEX,''); return; }
-  var hits=INDEX.filter(function(i){
-    return (i.t+' '+i.s+' '+i.x).toLowerCase().indexOf(term)!==-1;
-  });
+  var words=term.split(' ');
+  // every word must start a word in the entry; fall back to a match anywhere
+  function find(pre){ return INDEX.filter(function(i){ return words.every(function(w){ return i.n.indexOf(pre+w)!==-1; }); }); }
+  var hits=find(' '); if(!hits.length) hits=find('');
+  // pages and lists, then title matches, then the rest
+  function rank(i){ var t=words.every(function(w){ return i.nt.indexOf(' '+w)!==-1; }); return t ? (i.k==='Book' ? 1 : 0) : 2; }
+  hits=hits.map(function(h,n){ return [rank(h),n,h]; }).sort(function(a,b){ return a[0]-b[0]||a[1]-b[1]; }).map(function(h){ return h[2]; });
   render(hits, q.value.trim());
 }
 q.addEventListener('input', search);
-render(INDEX,'');
+var first=new URLSearchParams(location.search).get('q');   // search.html?q=...
+if(first){ q.value=first; search(); } else render(INDEX,'');
 </script>
 
 </body>
